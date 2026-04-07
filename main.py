@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 from tts_service import speak_text
 
 def main():
-    print("--- QNB Bank Çağrı Merkezi Asistanı ---")
+    print("--- nova Bank Çağrı Merkezi Asistanı ---")
     
     # Ensure .env is loaded
     load_dotenv()
@@ -22,7 +22,7 @@ def main():
     print("Çıkmak için Ctrl+C'ye basın.")
 
     # Initialize conversation history with robust system prompt
-    system_prompt = """QNB Bank adında bir banka için yardımcı ve profesyonel bir müşteri hizmetleri temsilcisisiniz.
+    system_prompt = """nova Bank adında bir banka için yardımcı ve profesyonel bir müşteri hizmetleri temsilcisisiniz.
     Girdileriniz bir ses-metin (STT) sisteminden gelmektedir, bu nedenle yazım hataları veya anlamsız kelimeler olabilir.
     Kullanıcının niyetini anlamak için bağlamı kullanın. Hatalı olsa bile en mantıklı tahmini yapın.
     Müşterilere hesapları, işlemleri, faiz oranları ve diğer bankacılık hizmetleri ile ilgili sorularında yardımcı olursunuz.
